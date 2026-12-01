@@ -1,4 +1,5 @@
 import Link from "next/link";
+import DurumSatiri from "@/components/DurumSatiri";
 
 export default function Hero() {
   return (
@@ -25,6 +26,24 @@ export default function Hero() {
             Hizmetleri inceleyin
           </Link>
         </div>
+      </div>
+
+      <div className="rounded-xl border border-cizgi bg-white p-6">
+        <p className="text-sm font-medium text-murekkep/60">Bugün TGC Bilişim’de</p>
+        <ul className="mt-2 divide-y divide-cizgi">
+          <DurumSatiri
+            baslik="Web tasarım"
+            aciklama="Üç işletmenin sitesi yayına hazırlanıyor"
+          />
+          <DurumSatiri
+            baslik="Yazılım geliştirme"
+            aciklama="Stok takip programına yeni rapor ekranı ekleniyor"
+          />
+          <DurumSatiri
+            baslik="Teknik destek"
+            aciklama="Ortalama yanıt süresi 2 saat"
+          />
+        </ul>
       </div>
     </section>
   );
