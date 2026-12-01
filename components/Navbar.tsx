@@ -21,6 +21,11 @@ export default function Navbar() {
             </Link>
           </li>
           <li>
+            <Link href="/#referanslar" className="hover:text-kobalt">
+              Referanslar
+            </Link>
+          </li>
+          <li>
             <Link
               href="/#iletisim"
               className="rounded-md bg-kobalt px-4 py-2 text-white hover:bg-kobalt-koyu"
