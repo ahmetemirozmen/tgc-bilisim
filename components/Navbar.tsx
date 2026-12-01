@@ -1,4 +1,5 @@
 import Link from "next/link";
+import MobileMenu from "@/components/MobileMenu";
 
 export default function Navbar() {
   return (
@@ -34,6 +35,8 @@ export default function Navbar() {
             </Link>
           </li>
         </ul>
+
+        <MobileMenu />
       </nav>
     </header>
   );
