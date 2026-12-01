@@ -1,4 +1,5 @@
 import { hizmetler } from "@/lib/hizmetler";
+import HizmetSatiri from "@/components/HizmetSatiri";
 
 export default function Hizmetler() {
   return (
@@ -11,13 +12,7 @@ export default function Hizmetler() {
 
         <ul className="mt-12 divide-y divide-cizgi border-y border-cizgi">
           {hizmetler.map((hizmet) => (
-            <li
-              key={hizmet.baslik}
-              className="grid gap-4 py-10 md:grid-cols-[1fr_2fr] md:gap-12"
-            >
-              <h3 className="font-display text-2xl font-bold">{hizmet.baslik}</h3>
-              <p className="text-lg">{hizmet.aciklama}</p>
-            </li>
+            <HizmetSatiri key={hizmet.baslik} hizmet={hizmet} />
           ))}
         </ul>
       </div>
