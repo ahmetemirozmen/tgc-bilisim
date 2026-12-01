@@ -1,11 +1,11 @@
 export type Hizmet = {
-    baslik: string;
-    aciklama: string;
-    ornekler: string [];
-}
+  baslik: string;
+  aciklama: string;
+  ornekler: string[];
+};
 
 export const hizmetler: Hizmet[] = [
-     {
+  {
     baslik: "Web tasarım",
     aciklama:
       "İşletmenizi internette doğru anlatan, telefonda da rahat açılan siteler kuruyoruz.",
@@ -33,6 +33,16 @@ export const hizmetler: Hizmet[] = [
       "Bakım ve onarım",
       "Yedekleme kurulumu",
       "Yeni bilgisayarların hazırlanması",
+    ],
+  },
+  {
+    baslik: "Kurumsal e-posta",
+    aciklama:
+      "Şirketinizin adıyla biten, güvenli ve her cihazdan erişilebilen e-posta adresleri kuruyoruz.",
+    ornekler: [
+      "ad@sirketiniz.com adresleri",
+      "Telefon ve bilgisayar kurulumu",
+      "Eski e-postaların taşınması",
     ],
   },
 ];
