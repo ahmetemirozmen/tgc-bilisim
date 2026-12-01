@@ -13,15 +13,11 @@ const metinFontu = Figtree({
 });
 
 export const metadata: Metadata = {
-  title: "TGC Bilişim", 
+  title: "TGC Bilişim",
   description: "İşletmeler için web tasarım, yazılım geliştirme ve teknik destek.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="tr" className={`${baslikFontu.variable} ${metinFontu.variable}`}>
       <body className="font-sans antialiased">{children}</body>
