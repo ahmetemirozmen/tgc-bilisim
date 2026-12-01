@@ -9,6 +9,11 @@
   --color-cizgi: #dce1e8;
 }
 
+@theme inline {
+  --font-display: var(--font-bricolage);
+  --font-sans: var(--font-figtree);
+}
+
 body {
   background: var(--color-zemin);
   color: var(--color-murekkep);
