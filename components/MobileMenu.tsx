@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { menuLinkleri } from "@/lib/menu";
 
 export default function MobileMenu() {
   const [acik, setAcik] = useState(false);
@@ -24,21 +25,13 @@ export default function MobileMenu() {
 
       {acik && (
         <ul className="absolute inset-x-0 top-full border-b border-cizgi bg-white px-6 py-4">
-          <li>
-            <Link href="/#hizmetler" onClick={kapat} className="block py-3 hover:text-kobalt">
-              Hizmetler
-            </Link>
-          </li>
-          <li>
-            <Link href="/#hakkimizda" onClick={kapat} className="block py-3 hover:text-kobalt">
-              Hakkımızda
-            </Link>
-          </li>
-          <li>
-            <Link href="/#referanslar" onClick={kapat} className="block py-3 hover:text-kobalt">
-              Referanslar
-            </Link>
-          </li>
+          {menuLinkleri.map((link) => (
+            <li key={link.href}>
+              <Link href={link.href} onClick={kapat} className="block py-3 hover:text-kobalt">
+                {link.etiket}
+              </Link>
+            </li>
+          ))}
           <li className="pt-3">
             <Link
               href="/#iletisim"
@@ -52,4 +45,4 @@ export default function MobileMenu() {
       )}
     </div>
   );
-}       
+}

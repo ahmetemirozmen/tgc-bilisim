@@ -1,5 +1,6 @@
 import Link from "next/link";
 import MobileMenu from "@/components/MobileMenu";
+import { menuLinkleri } from "@/lib/menu";
 
 export default function Navbar() {
   return (
@@ -11,21 +12,13 @@ export default function Navbar() {
         </Link>
 
         <ul className="hidden items-center gap-8 md:flex">
-          <li>
-            <Link href="/#hizmetler" className="hover:text-kobalt">
-              Hizmetler
-            </Link>
-          </li>
-          <li>
-            <Link href="/#hakkimizda" className="hover:text-kobalt">
-              Hakkımızda
-            </Link>
-          </li>
-          <li>
-            <Link href="/#referanslar" className="hover:text-kobalt">
-              Referanslar
-            </Link>
-          </li>
+          {menuLinkleri.map((link) => (
+            <li key={link.href}>
+              <Link href={link.href} className="hover:text-kobalt">
+                {link.etiket}
+              </Link>
+            </li>
+          ))}
           <li>
             <Link
               href="/#iletisim"
