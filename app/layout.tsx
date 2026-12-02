@@ -15,7 +15,10 @@ const metinFontu = Figtree({
 });
 
 export const metadata: Metadata = {
-  title: "TGC Bilişim",
+  title: {
+    default: "TGC Bilişim",
+    template: "%s | TGC Bilişim",
+  },
   description: "İşletmeler için web tasarım, yazılım geliştirme ve teknik destek.",
 };
 
@@ -29,4 +32,4 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </body>
     </html>
   );
-} 
+}
