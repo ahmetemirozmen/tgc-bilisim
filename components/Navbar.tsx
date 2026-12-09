@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const links = [
@@ -17,8 +18,8 @@ export default function Navbar(){
     return (
         <nav className="border-b bg-white">
             <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-                <Link href="/" className="text-2xl font-bold text-blue-600">
-                TGC Bilişim
+                <Link href="/">
+                    <Image src="/logo.png" alt="TGC Bilişim" width={176} height={32} priority />
                 </Link>
 
                 <div className="hidden md:flex gap-8">
