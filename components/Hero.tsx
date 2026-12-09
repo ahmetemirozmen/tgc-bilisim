@@ -1,4 +1,12 @@
 import Link from "next/link";
+import { Check } from "lucide-react";
+
+const features = [
+  "Kurulum gerektirmez",
+  "Telefondan erişim",
+  "Veriler Türkiye'de",
+  "KVKK uyumlu",
+];
 
 export default function Hero() {
   return (
@@ -21,8 +29,17 @@ export default function Hero() {
             Demo İsteyin
           </Link>
           <Link href="#cloudylog" className="border border-gray-600 px-6 py-3 rounded-lg font-medium text-center hover:bg-gray-800">
-            Cloudylog'u İnceleyin
+            Cloudylog&apos;u İnceleyin
           </Link>
+        </div>
+
+        <div className="mt-16 pt-8 border-t border-gray-800 flex flex-wrap gap-x-10 gap-y-4">
+          {features.map((feature) => (
+            <p key={feature} className="flex items-center gap-2 text-gray-400">
+              <Check size={18} className="text-blue-400" />
+              {feature}
+            </p>
+          ))}
         </div>
       </div>
     </section>
