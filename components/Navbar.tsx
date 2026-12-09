@@ -1,11 +1,10 @@
-import { link } from "fs";
 import Link from "next/link";
 
 const links = [
-    { name: "Özellikler", href: "#ozellikler"},
-    { name: "Fiyatlar", href: "#fiyatlar"},
-    { name: "SSS", href: "#sss"},
-    { name: "/", href: "#ozellikler"},
+    { name: "Cloudylog", href: "#cloudylog"},
+    { name: "Hizmetler", href: "#hizmetler"},
+    { name: "Referanslar", href: "#referanslar"},
+    { name: "İletişim", href: "/iletisim"},
 ];
 
 export default function Navbar(){
@@ -13,7 +12,7 @@ export default function Navbar(){
         <nav className="border-b bg-white">
             <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
                 <Link href="/" className="text-2xl font-bold text-blue-600">
-                Cloudylog
+                TGC Bilişim
                 </Link>
 
                 <div className="hidden md:flex gap-8">
@@ -25,7 +24,7 @@ export default function Navbar(){
                 </div>
 
                  <Link href="/iletisim" className="hidden md:block bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
-                Ücretsiz Deneyin
+                Demo İsteyin
                 </Link>
             </div>
         </nav>
