@@ -1,5 +1,4 @@
 import { Code, Plug, Headphones } from "lucide-react";
-import icon from "lucide-react/icons/";
 
 const services = [
     {
@@ -26,7 +25,7 @@ export default function Services() {
         <p className="text-blue-600 font-medium">Hizmetlerimiz</p>
         <h2 className="text-3xl md:text-4xl font-bold mt-2">Neler yapıyoruz?</h2>
         <p className="mt-4 text-lg text-gray-600 max-w-2xl">
-          Cloudylog'un yanında işletmelerin yazılım ihtiyaçlarına uçtan uca çözüm sunuyoruz.
+          Cloudylog&apos;un yanında işletmelerin yazılım ihtiyaçlarına uçtan uca çözüm sunuyoruz.
         </p>
 
         <div className="mt-12 grid gap-8 md:grid-cols-3">
