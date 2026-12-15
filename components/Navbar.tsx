@@ -6,9 +6,9 @@ import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const links = [
-    { name: "Cloudylog", href: "#cloudylog"},
-    { name: "Hizmetler", href: "#hizmetler"},
-    { name: "Referanslar", href: "#referanslar"},
+    { name: "Cloudylog", href: "/#cloudylog"},
+    { name: "Hizmetler", href: "/#hizmetler"},
+    { name: "Referanslar", href: "/#referanslar"},
     { name: "İletişim", href: "/iletisim"},
 ];
 
